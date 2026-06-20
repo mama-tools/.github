@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="profile/logo.jpg" width="200" alt="MamaTools Logo"/>
+  <img src="profile/logo.svg" width="200" alt="MamaTools Logo"/>
   <h1>Welcome to MamaTools</h1>
   <p><strong>A collection of entirely free, safe, and privacy-first web tools.</strong></p>
 </div>
